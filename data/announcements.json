@@ -1,0 +1,1388 @@
+[
+  {
+    "id": 1,
+    "text": "Hello, students. The trip is on the first Tuesday of next month. Homeroom teacher: Ms. Han Seonwoo. Make sure to pack comfortable sneakers, a 1L water bottle. This time the activity is a traditional craft experience. We will visit Hahoe Folk Village in Andong. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "the first Tuesday of next month",
+      "where": "Hahoe Folk Village in Andong",
+      "items": [
+        "comfortable sneakers",
+        "a 1L water bottle"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 2,
+    "text": "Please read the following carefully. The teacher in charge is Ms. Han Seonwoo. Destination: Seoraksan National Park. Each student should prepare personal medication, a hat, comfortable sneakers. We will gather at the school gate on July 3 at 8:30 AM.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "Seoraksan National Park",
+      "items": [
+        "personal medication",
+        "a hat",
+        "comfortable sneakers"
+      ],
+      "task": null,
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 3,
+    "text": "Please read the following carefully. What to bring: a handkerchief, sunscreen, a packed lunch. The trip is on September 20 to 22. Destination: Jeonju Hanok Village. We look forward to your participation.",
+    "labels": {
+      "when": "September 20 to 22",
+      "where": "Jeonju Hanok Village",
+      "items": [
+        "a handkerchief",
+        "sunscreen",
+        "a packed lunch"
+      ],
+      "task": null,
+      "teacher": null
+    }
+  },
+  {
+    "id": 4,
+    "text": "Here is the announcement for our upcoming field trip. We depart on the first Tuesday of next month. What to bring: a rain poncho, comfortable sneakers. Homeroom teacher: Ms. Lee Seoyeon. On site, we will be doing a survey of local specialty products. Destination: Odongdo Island in Yeosu. Please do not be late.",
+    "labels": {
+      "when": "the first Tuesday of next month",
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "a rain poncho",
+        "comfortable sneakers"
+      ],
+      "task": "a survey of local specialty products",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 5,
+    "text": "This is the notice for this month's field trip. This time the activity is writing a report after touring the heritage site. Please bring snacks, a change of clothes. The destination is Seongsan Ilchulbong Peak in Jeju. We will gather at the school gate on March 28 at 9:30 AM. Homeroom teacher: Ms. Park Doyoon.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "snacks",
+        "a change of clothes"
+      ],
+      "task": "writing a report after touring the heritage site",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 6,
+    "text": "Here is the announcement for our upcoming field trip. Homeroom teacher: Ms. Yoon Jiho. Destination: Odongdo Island in Yeosu. On site, we will be doing observing the tidal flat ecosystem. Departure: August 1 at noon.",
+    "labels": {
+      "when": "August 1 at noon",
+      "where": "Odongdo Island in Yeosu",
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Yoon Jiho"
+    }
+  },
+  {
+    "id": 7,
+    "text": "Here is the announcement for our upcoming field trip. Please bring sunscreen, a packed lunch. The teacher in charge is Mr. Lim Nayoon. On site, we will be doing sketching museum artifacts. We look forward to your participation.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": [
+        "sunscreen",
+        "a packed lunch"
+      ],
+      "task": "sketching museum artifacts",
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 8,
+    "text": "This is the notice for this month's field trip. We depart on August 1 at noon. The main schedule is an environmental cleanup activity. We will visit Haeundae Beach in Busan. Make sure to pack a packed lunch, a hat, snacks, a notebook and pen.",
+    "labels": {
+      "when": "August 1 at noon",
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "a packed lunch",
+        "a hat",
+        "snacks",
+        "a notebook and pen"
+      ],
+      "task": "an environmental cleanup activity",
+      "teacher": null
+    }
+  },
+  {
+    "id": 9,
+    "text": "This is the notice for this month's field trip. Homeroom teacher: Ms. Han Seonwoo. We depart on March 28 at 9:30 AM. Please bring a handkerchief, comfortable sneakers, a rain poncho, a 1L water bottle. This time we are going to Gyeongju Bulguksa Temple. This time the activity is listening to the site guide and taking notes. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "a handkerchief",
+        "comfortable sneakers",
+        "a rain poncho",
+        "a 1L water bottle"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 10,
+    "text": "This is the notice for this month's field trip. Activity: writing a report after touring the heritage site. The teacher in charge is Mr. Kang Sua. Please bring a notebook and pen, a change of clothes, comfortable sneakers. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": [
+        "a notebook and pen",
+        "a change of clothes",
+        "comfortable sneakers"
+      ],
+      "task": "writing a report after touring the heritage site",
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 11,
+    "text": "This is the notice for this month's field trip. This time we are going to Gyeongju Bulguksa Temple. Each student should prepare a rain poncho, a packed lunch. The trip is on August 1 at noon. Mr. Lim Nayoon will be leading the group. We look forward to your participation.",
+    "labels": {
+      "when": "August 1 at noon",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "a rain poncho",
+        "a packed lunch"
+      ],
+      "task": null,
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 12,
+    "text": "Please read the following carefully. The main schedule is a team history quiz. We will visit the German Village in Namhae. Homeroom teacher: Mr. Jung Hajun. We look forward to your participation.",
+    "labels": {
+      "when": null,
+      "where": "the German Village in Namhae",
+      "items": null,
+      "task": "a team history quiz",
+      "teacher": "Jung Hajun"
+    }
+  },
+  {
+    "id": 13,
+    "text": "Hello, students. Mr. Choi Jiwoo will be leading the group. The trip is on August 1 at noon. This time the activity is sketching museum artifacts. This time we are going to Haeundae Beach in Busan. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "August 1 at noon",
+      "where": "Haeundae Beach in Busan",
+      "items": null,
+      "task": "sketching museum artifacts",
+      "teacher": "Choi Jiwoo"
+    }
+  },
+  {
+    "id": 14,
+    "text": "Please read the following carefully. We will visit the National Museum of Korea. What to bring: a handkerchief, a camera. On site, we will be doing a group photo and talent show. We depart on October 5 at 7:40 AM. The teacher in charge is Ms. Lee Seoyeon. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "the National Museum of Korea",
+      "items": [
+        "a handkerchief",
+        "a camera"
+      ],
+      "task": "a group photo and talent show",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 15,
+    "text": "Here is the announcement for our upcoming field trip. The teacher in charge is Ms. Oh Yerin. On site, we will be doing an environmental cleanup activity. Please do not be late.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": null,
+      "task": "an environmental cleanup activity",
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 16,
+    "text": "This is the notice for this month's field trip. Departure: December 2 at 8:00 AM. This time the activity is a nature photography mission. Please contact Mr. Kim Minjun with any questions. Destination: Suncheon Bay Wetland. Each student should prepare a change of clothes, a hat, comfortable sneakers, a 1L water bottle.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Suncheon Bay Wetland",
+      "items": [
+        "a change of clothes",
+        "a hat",
+        "comfortable sneakers",
+        "a 1L water bottle"
+      ],
+      "task": "a nature photography mission",
+      "teacher": "Kim Minjun"
+    }
+  },
+  {
+    "id": 17,
+    "text": "Here is the announcement for our upcoming field trip. Please contact Ms. Kim Minjun with any questions. The destination is Jeonju Hanok Village. We depart on October 5 at 7:40 AM. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Jeonju Hanok Village",
+      "items": null,
+      "task": null,
+      "teacher": "Kim Minjun"
+    }
+  },
+  {
+    "id": 18,
+    "text": "This is the notice for this month's field trip. We depart on December 2 at 8:00 AM. The destination is Suncheon Bay Wetland. Make sure to pack a notebook and pen, comfortable sneakers. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Suncheon Bay Wetland",
+      "items": [
+        "a notebook and pen",
+        "comfortable sneakers"
+      ],
+      "task": null,
+      "teacher": null
+    }
+  },
+  {
+    "id": 19,
+    "text": "Here is the announcement for our upcoming field trip. Make sure to pack sunscreen, a hat, a rain poncho. We depart on September 20 to 22. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "September 20 to 22",
+      "where": null,
+      "items": [
+        "sunscreen",
+        "a hat",
+        "a rain poncho"
+      ],
+      "task": null,
+      "teacher": null
+    }
+  },
+  {
+    "id": 20,
+    "text": "This is the notice for this month's field trip. This time the activity is writing a report after touring the heritage site. Homeroom teacher: Ms. Jung Hajun. Departure: November 12 at 2:00 PM. Please do not be late.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": null,
+      "items": null,
+      "task": "writing a report after touring the heritage site",
+      "teacher": "Jung Hajun"
+    }
+  },
+  {
+    "id": 21,
+    "text": "This is the notice for this month's field trip. Please contact Ms. Lee Seoyeon with any questions. This time we are going to the National Museum of Korea. Activity: listening to the site guide and taking notes. Make sure to pack a notebook and pen, comfortable sneakers, snacks, personal medication. We depart on March 28 at 9:30 AM. Please do not be late.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "the National Museum of Korea",
+      "items": [
+        "a notebook and pen",
+        "comfortable sneakers",
+        "snacks",
+        "personal medication"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 22,
+    "text": "This is the notice for this month's field trip. We depart on the first Tuesday of next month. Activity: a traditional craft experience. Destination: Hahoe Folk Village in Andong. What to bring: snacks, comfortable sneakers, a hat. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "the first Tuesday of next month",
+      "where": "Hahoe Folk Village in Andong",
+      "items": [
+        "snacks",
+        "comfortable sneakers",
+        "a hat"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": null
+    }
+  },
+  {
+    "id": 23,
+    "text": "Hello, students. The main schedule is observing the tidal flat ecosystem. Homeroom teacher: Mr. Jung Hajun. Departure: May 8 at 10:00 AM. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "May 8 at 10:00 AM",
+      "where": null,
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Jung Hajun"
+    }
+  },
+  {
+    "id": 24,
+    "text": "Here is the announcement for our upcoming field trip. The destination is Hahoe Folk Village in Andong. Activity: a survey of local specialty products. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": null,
+      "where": "Hahoe Folk Village in Andong",
+      "items": null,
+      "task": "a survey of local specialty products",
+      "teacher": null
+    }
+  },
+  {
+    "id": 25,
+    "text": "This is the notice for this month's field trip. Homeroom teacher: Mr. Kim Minjun. We depart on November 12 at 2:00 PM. We will visit Haeundae Beach in Busan.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": "Haeundae Beach in Busan",
+      "items": null,
+      "task": null,
+      "teacher": "Kim Minjun"
+    }
+  },
+  {
+    "id": 26,
+    "text": "This is the notice for this month's field trip. We will visit the German Village in Namhae. Mr. Han Seonwoo will be leading the group. Please do not be late.",
+    "labels": {
+      "when": null,
+      "where": "the German Village in Namhae",
+      "items": null,
+      "task": null,
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 27,
+    "text": "Please read the following carefully. Please bring a hat, a change of clothes. Homeroom teacher: Ms. Jung Hajun.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": [
+        "a hat",
+        "a change of clothes"
+      ],
+      "task": null,
+      "teacher": "Jung Hajun"
+    }
+  },
+  {
+    "id": 28,
+    "text": "This is the notice for this month's field trip. Ms. Oh Yerin will be leading the group. This time the activity is sketching museum artifacts. We will visit Seongsan Ilchulbong Peak in Jeju. Each student should prepare comfortable sneakers, a rain poncho, a notebook and pen. We will gather at the school gate on November 12 at 2:00 PM.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "comfortable sneakers",
+        "a rain poncho",
+        "a notebook and pen"
+      ],
+      "task": "sketching museum artifacts",
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 29,
+    "text": "Here is the announcement for our upcoming field trip. Make sure to pack a handkerchief, a camera, a notebook and pen. We will visit Gyeongju Bulguksa Temple. The main schedule is a group photo and talent show. We will gather at the school gate on November 12 at 2:00 PM. The teacher in charge is Ms. Oh Yerin. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "a handkerchief",
+        "a camera",
+        "a notebook and pen"
+      ],
+      "task": "a group photo and talent show",
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 30,
+    "text": "Here is the announcement for our upcoming field trip. The main schedule is listening to the site guide and taking notes. Please bring a change of clothes, comfortable sneakers. Departure: November 12 at 2:00 PM. The teacher in charge is Mr. Lee Seoyeon. Destination: Jeonju Hanok Village. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": "Jeonju Hanok Village",
+      "items": [
+        "a change of clothes",
+        "comfortable sneakers"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 31,
+    "text": "Hello, students. On site, we will be doing a team history quiz. We depart on October 5 at 7:40 AM. This time we are going to Hahoe Folk Village in Andong. The teacher in charge is Ms. Lee Seoyeon.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Hahoe Folk Village in Andong",
+      "items": null,
+      "task": "a team history quiz",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 32,
+    "text": "Hello, students. The trip is on March 28 at 9:30 AM. This time we are going to Hahoe Folk Village in Andong. Please bring snacks, a notebook and pen, sunscreen. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Hahoe Folk Village in Andong",
+      "items": [
+        "snacks",
+        "a notebook and pen",
+        "sunscreen"
+      ],
+      "task": null,
+      "teacher": null
+    }
+  },
+  {
+    "id": 33,
+    "text": "This is the notice for this month's field trip. The destination is the German Village in Namhae. The main schedule is a survey of local specialty products. Be sure to follow all safety rules.",
+    "labels": {
+      "when": null,
+      "where": "the German Village in Namhae",
+      "items": null,
+      "task": "a survey of local specialty products",
+      "teacher": null
+    }
+  },
+  {
+    "id": 34,
+    "text": "Please read the following carefully. What to bring: personal medication, a camera, a notebook and pen. The destination is Gyeongpo Beach in Gangneung. Departure: July 3 at 8:30 AM. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "Gyeongpo Beach in Gangneung",
+      "items": [
+        "personal medication",
+        "a camera",
+        "a notebook and pen"
+      ],
+      "task": null,
+      "teacher": null
+    }
+  },
+  {
+    "id": 35,
+    "text": "This is the notice for this month's field trip. Each student should prepare a rain poncho, a notebook and pen. The main schedule is an environmental cleanup activity. The destination is the Royal Tomb of King Muryeong. Ms. Lim Nayoon will be leading the group. The trip is on May 8 at 10:00 AM. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "May 8 at 10:00 AM",
+      "where": "the Royal Tomb of King Muryeong",
+      "items": [
+        "a rain poncho",
+        "a notebook and pen"
+      ],
+      "task": "an environmental cleanup activity",
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 36,
+    "text": "Hello, students. Departure: December 2 at 8:00 AM. Please bring a hat, a camera, a rain poncho. Homeroom teacher: Mr. Lee Seoyeon. On site, we will be doing a traditional craft experience. We will visit Seongsan Ilchulbong Peak in Jeju. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "a hat",
+        "a camera",
+        "a rain poncho"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 37,
+    "text": "This is the notice for this month's field trip. Ms. Lim Nayoon will be leading the group. On site, we will be doing sketching museum artifacts. The trip is on June 15 at 9:00 AM. Destination: the Royal Tomb of King Muryeong. Please bring a packed lunch, a handkerchief, a change of clothes, a 1L water bottle. We look forward to your participation.",
+    "labels": {
+      "when": "June 15 at 9:00 AM",
+      "where": "the Royal Tomb of King Muryeong",
+      "items": [
+        "a packed lunch",
+        "a handkerchief",
+        "a change of clothes",
+        "a 1L water bottle"
+      ],
+      "task": "sketching museum artifacts",
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 38,
+    "text": "Please read the following carefully. Destination: Haeundae Beach in Busan. The main schedule is sketching museum artifacts. Each student should prepare a rain poncho, a 1L water bottle. Ms. Han Seonwoo will be leading the group.",
+    "labels": {
+      "when": null,
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "a rain poncho",
+        "a 1L water bottle"
+      ],
+      "task": "sketching museum artifacts",
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 39,
+    "text": "Please read the following carefully. Departure: September 20 to 22. This time we are going to Odongdo Island in Yeosu. Please bring a rain poncho, a packed lunch. The teacher in charge is Ms. Park Doyoon. We look forward to your participation.",
+    "labels": {
+      "when": "September 20 to 22",
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "a rain poncho",
+        "a packed lunch"
+      ],
+      "task": null,
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 40,
+    "text": "This is the notice for this month's field trip. Please contact Ms. Park Doyoon with any questions. Make sure to pack a rain poncho, a handkerchief, a packed lunch, a hat. This time we are going to Jeonju Hanok Village. We depart on May 8 at 10:00 AM. This time the activity is observing the tidal flat ecosystem. Please do not be late.",
+    "labels": {
+      "when": "May 8 at 10:00 AM",
+      "where": "Jeonju Hanok Village",
+      "items": [
+        "a rain poncho",
+        "a handkerchief",
+        "a packed lunch",
+        "a hat"
+      ],
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 41,
+    "text": "This is the notice for this month's field trip. Departure: October 5 at 7:40 AM. This time the activity is a nature photography mission. Ms. Park Doyoon will be leading the group. This time we are going to Gyeongju Bulguksa Temple. Please bring a handkerchief, personal medication. We look forward to your participation.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "a handkerchief",
+        "personal medication"
+      ],
+      "task": "a nature photography mission",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 42,
+    "text": "This is the notice for this month's field trip. What to bring: comfortable sneakers, a change of clothes, a 1L water bottle, sunscreen. We will visit the National Museum of Korea. The teacher in charge is Ms. Yoon Jiho. We will gather at the school gate on November 12 at 2:00 PM. This time the activity is listening to the site guide and taking notes. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": "the National Museum of Korea",
+      "items": [
+        "comfortable sneakers",
+        "a change of clothes",
+        "a 1L water bottle",
+        "sunscreen"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": "Yoon Jiho"
+    }
+  },
+  {
+    "id": 43,
+    "text": "Hello, students. We will visit the German Village in Namhae. Make sure to pack comfortable sneakers, a handkerchief. Please contact Mr. Park Doyoon with any questions. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": null,
+      "where": "the German Village in Namhae",
+      "items": [
+        "comfortable sneakers",
+        "a handkerchief"
+      ],
+      "task": null,
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 44,
+    "text": "Here is the announcement for our upcoming field trip. What to bring: a camera, a hat, snacks. Activity: a survey of local specialty products. Be sure to follow all safety rules.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": [
+        "a camera",
+        "a hat",
+        "snacks"
+      ],
+      "task": "a survey of local specialty products",
+      "teacher": null
+    }
+  },
+  {
+    "id": 45,
+    "text": "Please read the following carefully. On site, we will be doing an environmental cleanup activity. Destination: Jeonju Hanok Village. Departure: July 3 at 8:30 AM.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "Jeonju Hanok Village",
+      "items": null,
+      "task": "an environmental cleanup activity",
+      "teacher": null
+    }
+  },
+  {
+    "id": 46,
+    "text": "This is the notice for this month's field trip. The main schedule is a traditional craft experience. Destination: Gyeongpo Beach in Gangneung. We will gather at the school gate on October 5 at 7:40 AM. Mr. Oh Yerin will be leading the group. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Gyeongpo Beach in Gangneung",
+      "items": null,
+      "task": "a traditional craft experience",
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 47,
+    "text": "Hello, students. We depart on June 15 at 9:00 AM. Destination: the Royal Tomb of King Muryeong. Mr. Lee Seoyeon will be leading the group. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "June 15 at 9:00 AM",
+      "where": "the Royal Tomb of King Muryeong",
+      "items": null,
+      "task": null,
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 48,
+    "text": "Here is the announcement for our upcoming field trip. What to bring: a handkerchief, snacks, a notebook and pen. This time we are going to Odongdo Island in Yeosu. This time the activity is a group photo and talent show. We will gather at the school gate on October 5 at 7:40 AM. We look forward to your participation.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "a handkerchief",
+        "snacks",
+        "a notebook and pen"
+      ],
+      "task": "a group photo and talent show",
+      "teacher": null
+    }
+  },
+  {
+    "id": 49,
+    "text": "Here is the announcement for our upcoming field trip. This time we are going to Gyeongju Bulguksa Temple. Departure: December 2 at 8:00 AM. What to bring: comfortable sneakers, a hat, sunscreen. Homeroom teacher: Mr. Yoon Jiho. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "comfortable sneakers",
+        "a hat",
+        "sunscreen"
+      ],
+      "task": null,
+      "teacher": "Yoon Jiho"
+    }
+  },
+  {
+    "id": 50,
+    "text": "Hello, students. Activity: writing a report after touring the heritage site. We depart on next Friday at 1:00 PM. What to bring: a handkerchief, a hat, a change of clothes. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "next Friday at 1:00 PM",
+      "where": null,
+      "items": [
+        "a handkerchief",
+        "a hat",
+        "a change of clothes"
+      ],
+      "task": "writing a report after touring the heritage site",
+      "teacher": null
+    }
+  },
+  {
+    "id": 51,
+    "text": "Please read the following carefully. Each student should prepare a hat, a rain poncho, a notebook and pen. Homeroom teacher: Ms. Lee Seoyeon. Please do not be late.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": [
+        "a hat",
+        "a rain poncho",
+        "a notebook and pen"
+      ],
+      "task": null,
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 52,
+    "text": "Here is the announcement for our upcoming field trip. The trip is on December 2 at 8:00 AM. What to bring: a camera, a change of clothes, a hat, a rain poncho. The main schedule is a traditional craft experience. We look forward to your participation.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": null,
+      "items": [
+        "a camera",
+        "a change of clothes",
+        "a hat",
+        "a rain poncho"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": null
+    }
+  },
+  {
+    "id": 53,
+    "text": "Please read the following carefully. The destination is the German Village in Namhae. The main schedule is a team history quiz. Please contact Ms. Park Doyoon with any questions. Each student should prepare a hat, sunscreen. Please do not be late.",
+    "labels": {
+      "when": null,
+      "where": "the German Village in Namhae",
+      "items": [
+        "a hat",
+        "sunscreen"
+      ],
+      "task": "a team history quiz",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 54,
+    "text": "This is the notice for this month's field trip. We will visit Odongdo Island in Yeosu. The teacher in charge is Ms. Han Seonwoo. What to bring: sunscreen, a 1L water bottle, a notebook and pen, comfortable sneakers. Please do not be late.",
+    "labels": {
+      "when": null,
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "sunscreen",
+        "a 1L water bottle",
+        "a notebook and pen",
+        "comfortable sneakers"
+      ],
+      "task": null,
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 55,
+    "text": "Here is the announcement for our upcoming field trip. This time we are going to Odongdo Island in Yeosu. Make sure to pack a change of clothes, a hat, a notebook and pen, a 1L water bottle. We depart on March 28 at 9:30 AM. The teacher in charge is Ms. Kim Minjun.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "a change of clothes",
+        "a hat",
+        "a notebook and pen",
+        "a 1L water bottle"
+      ],
+      "task": null,
+      "teacher": "Kim Minjun"
+    }
+  },
+  {
+    "id": 56,
+    "text": "Please read the following carefully. Please bring personal medication, a notebook and pen, a hat. We depart on November 12 at 2:00 PM. This time we are going to Jeonju Hanok Village. The main schedule is listening to the site guide and taking notes. We look forward to your participation.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": "Jeonju Hanok Village",
+      "items": [
+        "personal medication",
+        "a notebook and pen",
+        "a hat"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": null
+    }
+  },
+  {
+    "id": 57,
+    "text": "Here is the announcement for our upcoming field trip. Homeroom teacher: Mr. Lee Seoyeon. Activity: observing the tidal flat ecosystem. The destination is the National Museum of Korea. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": null,
+      "where": "the National Museum of Korea",
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 58,
+    "text": "Here is the announcement for our upcoming field trip. Destination: Suncheon Bay Wetland. This time the activity is a team history quiz. Homeroom teacher: Mr. Jung Hajun. We look forward to your participation.",
+    "labels": {
+      "when": null,
+      "where": "Suncheon Bay Wetland",
+      "items": null,
+      "task": "a team history quiz",
+      "teacher": "Jung Hajun"
+    }
+  },
+  {
+    "id": 59,
+    "text": "This is the notice for this month's field trip. Destination: Haeundae Beach in Busan. The trip is on October 5 at 7:40 AM. Ms. Lee Seoyeon will be leading the group. Please bring a packed lunch, a notebook and pen.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "a packed lunch",
+        "a notebook and pen"
+      ],
+      "task": null,
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 60,
+    "text": "Here is the announcement for our upcoming field trip. Each student should prepare a change of clothes, a notebook and pen. This time we are going to Odongdo Island in Yeosu. Ms. Lee Seoyeon will be leading the group. We will gather at the school gate on May 8 at 10:00 AM. We look forward to your participation.",
+    "labels": {
+      "when": "May 8 at 10:00 AM",
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "a change of clothes",
+        "a notebook and pen"
+      ],
+      "task": null,
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 61,
+    "text": "Please read the following carefully. Make sure to pack a camera, a 1L water bottle. Departure: March 28 at 9:30 AM. We will visit Gyeongpo Beach in Gangneung. Ms. Choi Jiwoo will be leading the group. Activity: a survey of local specialty products. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Gyeongpo Beach in Gangneung",
+      "items": [
+        "a camera",
+        "a 1L water bottle"
+      ],
+      "task": "a survey of local specialty products",
+      "teacher": "Choi Jiwoo"
+    }
+  },
+  {
+    "id": 62,
+    "text": "This is the notice for this month's field trip. The teacher in charge is Ms. Park Doyoon. On site, we will be doing observing the tidal flat ecosystem. We will visit Seoraksan National Park. The trip is on July 3 at 8:30 AM. We look forward to your participation.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "Seoraksan National Park",
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 63,
+    "text": "Hello, students. Homeroom teacher: Ms. Oh Yerin. What to bring: a 1L water bottle, sunscreen. On site, we will be doing observing the tidal flat ecosystem. We will visit Odongdo Island in Yeosu. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": null,
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "a 1L water bottle",
+        "sunscreen"
+      ],
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 64,
+    "text": "This is the notice for this month's field trip. We will gather at the school gate on next Friday at 1:00 PM. The teacher in charge is Mr. Kim Minjun. The main schedule is observing the tidal flat ecosystem. Please do not be late.",
+    "labels": {
+      "when": "next Friday at 1:00 PM",
+      "where": null,
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Kim Minjun"
+    }
+  },
+  {
+    "id": 65,
+    "text": "Please read the following carefully. This time we are going to Haeundae Beach in Busan. Ms. Oh Yerin will be leading the group. We depart on June 15 at 9:00 AM. Each student should prepare a 1L water bottle, a hat, a change of clothes, a notebook and pen. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "June 15 at 9:00 AM",
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "a 1L water bottle",
+        "a hat",
+        "a change of clothes",
+        "a notebook and pen"
+      ],
+      "task": null,
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 66,
+    "text": "Here is the announcement for our upcoming field trip. Please contact Mr. Jung Hajun with any questions. This time we are going to Hahoe Folk Village in Andong. Make sure to pack a rain poncho, a hat. On site, we will be doing a team history quiz. We will gather at the school gate on September 20 to 22. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "September 20 to 22",
+      "where": "Hahoe Folk Village in Andong",
+      "items": [
+        "a rain poncho",
+        "a hat"
+      ],
+      "task": "a team history quiz",
+      "teacher": "Jung Hajun"
+    }
+  },
+  {
+    "id": 67,
+    "text": "This is the notice for this month's field trip. We will gather at the school gate on July 3 at 8:30 AM. This time we are going to the German Village in Namhae. What to bring: comfortable sneakers, a change of clothes, a 1L water bottle. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "the German Village in Namhae",
+      "items": [
+        "comfortable sneakers",
+        "a change of clothes",
+        "a 1L water bottle"
+      ],
+      "task": null,
+      "teacher": null
+    }
+  },
+  {
+    "id": 68,
+    "text": "Hello, students. Departure: April 19 at 8:00 AM. The main schedule is observing the tidal flat ecosystem. We will visit Seoraksan National Park. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "April 19 at 8:00 AM",
+      "where": "Seoraksan National Park",
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": null
+    }
+  },
+  {
+    "id": 69,
+    "text": "Here is the announcement for our upcoming field trip. The teacher in charge is Mr. Choi Jiwoo. This time we are going to Odongdo Island in Yeosu. Make sure to pack snacks, a rain poncho, sunscreen, personal medication.",
+    "labels": {
+      "when": null,
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "snacks",
+        "a rain poncho",
+        "sunscreen",
+        "personal medication"
+      ],
+      "task": null,
+      "teacher": "Choi Jiwoo"
+    }
+  },
+  {
+    "id": 70,
+    "text": "Please read the following carefully. We will gather at the school gate on April 19 at 8:00 AM. Mr. Park Doyoon will be leading the group. What to bring: personal medication, a handkerchief, a camera, sunscreen. Please do not be late.",
+    "labels": {
+      "when": "April 19 at 8:00 AM",
+      "where": null,
+      "items": [
+        "personal medication",
+        "a handkerchief",
+        "a camera",
+        "sunscreen"
+      ],
+      "task": null,
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 71,
+    "text": "Hello, students. Please bring personal medication, snacks, a notebook and pen, a change of clothes. This time we are going to Seoraksan National Park. Mr. Kang Sua will be leading the group. The main schedule is a group photo and talent show. Departure: October 5 at 7:40 AM.",
+    "labels": {
+      "when": "October 5 at 7:40 AM",
+      "where": "Seoraksan National Park",
+      "items": [
+        "personal medication",
+        "snacks",
+        "a notebook and pen",
+        "a change of clothes"
+      ],
+      "task": "a group photo and talent show",
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 72,
+    "text": "Please read the following carefully. The teacher in charge is Ms. Kang Sua. Destination: Seongsan Ilchulbong Peak in Jeju. Please bring a notebook and pen, a camera, sunscreen. We depart on March 28 at 9:30 AM. Please do not be late.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "a notebook and pen",
+        "a camera",
+        "sunscreen"
+      ],
+      "task": null,
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 73,
+    "text": "Please read the following carefully. We depart on March 28 at 9:30 AM. Homeroom teacher: Mr. Yoon Jiho. Destination: Seongsan Ilchulbong Peak in Jeju. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": null,
+      "task": null,
+      "teacher": "Yoon Jiho"
+    }
+  },
+  {
+    "id": 74,
+    "text": "Please read the following carefully. Homeroom teacher: Mr. Lim Nayoon. On site, we will be doing a traditional craft experience. We will gather at the school gate on the first Tuesday of next month. Make sure to pack sunscreen, comfortable sneakers, a camera, a hat. We look forward to your participation.",
+    "labels": {
+      "when": "the first Tuesday of next month",
+      "where": null,
+      "items": [
+        "sunscreen",
+        "comfortable sneakers",
+        "a camera",
+        "a hat"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 75,
+    "text": "Here is the announcement for our upcoming field trip. We depart on March 28 at 9:30 AM. We will visit Hahoe Folk Village in Andong. Please contact Mr. Yoon Jiho with any questions. Make sure to pack a packed lunch, a camera. This time the activity is a group photo and talent show.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Hahoe Folk Village in Andong",
+      "items": [
+        "a packed lunch",
+        "a camera"
+      ],
+      "task": "a group photo and talent show",
+      "teacher": "Yoon Jiho"
+    }
+  },
+  {
+    "id": 76,
+    "text": "Here is the announcement for our upcoming field trip. We will gather at the school gate on the first Tuesday of next month. Please contact Ms. Lim Nayoon with any questions. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "the first Tuesday of next month",
+      "where": null,
+      "items": null,
+      "task": null,
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 77,
+    "text": "This is the notice for this month's field trip. Make sure to pack snacks, a 1L water bottle, a hat, a handkerchief. This time we are going to the Royal Tomb of King Muryeong. Activity: a nature photography mission. We look forward to your participation.",
+    "labels": {
+      "when": null,
+      "where": "the Royal Tomb of King Muryeong",
+      "items": [
+        "snacks",
+        "a 1L water bottle",
+        "a hat",
+        "a handkerchief"
+      ],
+      "task": "a nature photography mission",
+      "teacher": null
+    }
+  },
+  {
+    "id": 78,
+    "text": "Please read the following carefully. The teacher in charge is Ms. Kang Sua. This time the activity is a traditional craft experience. We will visit Gyeongju Bulguksa Temple. What to bring: sunscreen, a rain poncho, a notebook and pen, a 1L water bottle. Be sure to follow all safety rules.",
+    "labels": {
+      "when": null,
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "sunscreen",
+        "a rain poncho",
+        "a notebook and pen",
+        "a 1L water bottle"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 79,
+    "text": "Hello, students. Please contact Mr. Choi Jiwoo with any questions. Each student should prepare snacks, personal medication. On site, we will be doing observing the tidal flat ecosystem. The destination is the National Museum of Korea. The trip is on July 3 at 8:30 AM. We look forward to your participation.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "the National Museum of Korea",
+      "items": [
+        "snacks",
+        "personal medication"
+      ],
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Choi Jiwoo"
+    }
+  },
+  {
+    "id": 80,
+    "text": "This is the notice for this month's field trip. What to bring: a notebook and pen, comfortable sneakers, personal medication. The teacher in charge is Ms. Park Doyoon. Activity: a traditional craft experience. The destination is the German Village in Namhae. Be sure to follow all safety rules.",
+    "labels": {
+      "when": null,
+      "where": "the German Village in Namhae",
+      "items": [
+        "a notebook and pen",
+        "comfortable sneakers",
+        "personal medication"
+      ],
+      "task": "a traditional craft experience",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 81,
+    "text": "Hello, students. What to bring: a camera, sunscreen, a packed lunch, comfortable sneakers. On site, we will be doing an environmental cleanup activity. Departure: July 3 at 8:30 AM. Ms. Park Doyoon will be leading the group. This time we are going to Suncheon Bay Wetland. Please do not be late.",
+    "labels": {
+      "when": "July 3 at 8:30 AM",
+      "where": "Suncheon Bay Wetland",
+      "items": [
+        "a camera",
+        "sunscreen",
+        "a packed lunch",
+        "comfortable sneakers"
+      ],
+      "task": "an environmental cleanup activity",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 82,
+    "text": "Please read the following carefully. Please contact Ms. Choi Jiwoo with any questions. This time the activity is a nature photography mission. We will gather at the school gate on November 12 at 2:00 PM. We look forward to your participation.",
+    "labels": {
+      "when": "November 12 at 2:00 PM",
+      "where": null,
+      "items": null,
+      "task": "a nature photography mission",
+      "teacher": "Choi Jiwoo"
+    }
+  },
+  {
+    "id": 83,
+    "text": "Here is the announcement for our upcoming field trip. Activity: observing the tidal flat ecosystem. What to bring: a camera, a change of clothes, sunscreen. The destination is Seongsan Ilchulbong Peak in Jeju.",
+    "labels": {
+      "when": null,
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "a camera",
+        "a change of clothes",
+        "sunscreen"
+      ],
+      "task": "observing the tidal flat ecosystem",
+      "teacher": null
+    }
+  },
+  {
+    "id": 84,
+    "text": "This is the notice for this month's field trip. This time the activity is a nature photography mission. Each student should prepare a change of clothes, comfortable sneakers, sunscreen. We will gather at the school gate on December 2 at 8:00 AM. We will visit Haeundae Beach in Busan. Ms. Lee Seoyeon will be leading the group. We look forward to your participation.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "a change of clothes",
+        "comfortable sneakers",
+        "sunscreen"
+      ],
+      "task": "a nature photography mission",
+      "teacher": "Lee Seoyeon"
+    }
+  },
+  {
+    "id": 85,
+    "text": "Here is the announcement for our upcoming field trip. We depart on June 15 at 9:00 AM. Make sure to pack sunscreen, a change of clothes, a 1L water bottle. We will visit Odongdo Island in Yeosu. On site, we will be doing an environmental cleanup activity. We look forward to your participation.",
+    "labels": {
+      "when": "June 15 at 9:00 AM",
+      "where": "Odongdo Island in Yeosu",
+      "items": [
+        "sunscreen",
+        "a change of clothes",
+        "a 1L water bottle"
+      ],
+      "task": "an environmental cleanup activity",
+      "teacher": null
+    }
+  },
+  {
+    "id": 86,
+    "text": "Please read the following carefully. Homeroom teacher: Ms. Lim Nayoon. Destination: Suncheon Bay Wetland. Please bring a change of clothes, a rain poncho, a 1L water bottle, a packed lunch. We will gather at the school gate on May 8 at 10:00 AM. We look forward to your participation.",
+    "labels": {
+      "when": "May 8 at 10:00 AM",
+      "where": "Suncheon Bay Wetland",
+      "items": [
+        "a change of clothes",
+        "a rain poncho",
+        "a 1L water bottle",
+        "a packed lunch"
+      ],
+      "task": null,
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 87,
+    "text": "Hello, students. This time the activity is a group photo and talent show. We depart on December 2 at 8:00 AM. Make sure to pack a rain poncho, a packed lunch. The destination is Seongsan Ilchulbong Peak in Jeju. Please contact Ms. Kang Sua with any questions. Please do not be late.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "a rain poncho",
+        "a packed lunch"
+      ],
+      "task": "a group photo and talent show",
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 88,
+    "text": "Here is the announcement for our upcoming field trip. What to bring: a 1L water bottle, a change of clothes, a handkerchief, snacks. Mr. Park Doyoon will be leading the group. The main schedule is a team history quiz. Destination: Haeundae Beach in Busan. The trip is on March 28 at 9:30 AM. Please do not be late.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "a 1L water bottle",
+        "a change of clothes",
+        "a handkerchief",
+        "snacks"
+      ],
+      "task": "a team history quiz",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 89,
+    "text": "Here is the announcement for our upcoming field trip. On site, we will be doing a traditional craft experience. Destination: Seoraksan National Park. Please contact Mr. Park Doyoon with any questions. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": null,
+      "where": "Seoraksan National Park",
+      "items": null,
+      "task": "a traditional craft experience",
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 90,
+    "text": "Please read the following carefully. Each student should prepare a rain poncho, personal medication, a notebook and pen, comfortable sneakers. Destination: Gyeongju Bulguksa Temple. The trip is on June 15 at 9:00 AM. Please contact Ms. Han Seonwoo with any questions. Be sure to follow all safety rules.",
+    "labels": {
+      "when": "June 15 at 9:00 AM",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": [
+        "a rain poncho",
+        "personal medication",
+        "a notebook and pen",
+        "comfortable sneakers"
+      ],
+      "task": null,
+      "teacher": "Han Seonwoo"
+    }
+  },
+  {
+    "id": 91,
+    "text": "Hello, students. The teacher in charge is Ms. Lim Nayoon. Please bring sunscreen, a notebook and pen, a packed lunch, a camera. We depart on March 28 at 9:30 AM. Destination: Seongsan Ilchulbong Peak in Jeju. The main schedule is listening to the site guide and taking notes. Please do not be late.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Seongsan Ilchulbong Peak in Jeju",
+      "items": [
+        "sunscreen",
+        "a notebook and pen",
+        "a packed lunch",
+        "a camera"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 92,
+    "text": "Hello, students. Please contact Ms. Lim Nayoon with any questions. Each student should prepare a packed lunch, a change of clothes. Be sure to follow all safety rules.",
+    "labels": {
+      "when": null,
+      "where": null,
+      "items": [
+        "a packed lunch",
+        "a change of clothes"
+      ],
+      "task": null,
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 93,
+    "text": "Here is the announcement for our upcoming field trip. On site, we will be doing a team history quiz. Ms. Kang Sua will be leading the group. Each student should prepare snacks, comfortable sneakers, a 1L water bottle. We will gather at the school gate on April 19 at 8:00 AM. Please do not be late.",
+    "labels": {
+      "when": "April 19 at 8:00 AM",
+      "where": null,
+      "items": [
+        "snacks",
+        "comfortable sneakers",
+        "a 1L water bottle"
+      ],
+      "task": "a team history quiz",
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 94,
+    "text": "Here is the announcement for our upcoming field trip. This time we are going to Haeundae Beach in Busan. What to bring: sunscreen, a camera, snacks. Homeroom teacher: Ms. Park Doyoon. The trip is on March 28 at 9:30 AM. Please do not be late.",
+    "labels": {
+      "when": "March 28 at 9:30 AM",
+      "where": "Haeundae Beach in Busan",
+      "items": [
+        "sunscreen",
+        "a camera",
+        "snacks"
+      ],
+      "task": null,
+      "teacher": "Park Doyoon"
+    }
+  },
+  {
+    "id": 95,
+    "text": "This is the notice for this month's field trip. Destination: Hahoe Folk Village in Andong. What to bring: a notebook and pen, personal medication. Please contact Ms. Oh Yerin with any questions. We look forward to your participation.",
+    "labels": {
+      "when": null,
+      "where": "Hahoe Folk Village in Andong",
+      "items": [
+        "a notebook and pen",
+        "personal medication"
+      ],
+      "task": null,
+      "teacher": "Oh Yerin"
+    }
+  },
+  {
+    "id": 96,
+    "text": "This is the notice for this month's field trip. We will visit Hahoe Folk Village in Andong. The trip is on December 2 at 8:00 AM. The main schedule is a nature photography mission. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "Hahoe Folk Village in Andong",
+      "items": null,
+      "task": "a nature photography mission",
+      "teacher": null
+    }
+  },
+  {
+    "id": 97,
+    "text": "This is the notice for this month's field trip. The trip is on September 20 to 22. This time the activity is a traditional craft experience. This time we are going to Hahoe Folk Village in Andong. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "September 20 to 22",
+      "where": "Hahoe Folk Village in Andong",
+      "items": null,
+      "task": "a traditional craft experience",
+      "teacher": null
+    }
+  },
+  {
+    "id": 98,
+    "text": "Please read the following carefully. The destination is the German Village in Namhae. Please contact Ms. Lim Nayoon with any questions. The trip is on December 2 at 8:00 AM. The main schedule is listening to the site guide and taking notes. Each student should prepare a rain poncho, snacks, sunscreen, a change of clothes.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": "the German Village in Namhae",
+      "items": [
+        "a rain poncho",
+        "snacks",
+        "sunscreen",
+        "a change of clothes"
+      ],
+      "task": "listening to the site guide and taking notes",
+      "teacher": "Lim Nayoon"
+    }
+  },
+  {
+    "id": 99,
+    "text": "Please read the following carefully. We will gather at the school gate on December 2 at 8:00 AM. Ms. Kang Sua will be leading the group. We look forward to your participation.",
+    "labels": {
+      "when": "December 2 at 8:00 AM",
+      "where": null,
+      "items": null,
+      "task": null,
+      "teacher": "Kang Sua"
+    }
+  },
+  {
+    "id": 100,
+    "text": "Please read the following carefully. On site, we will be doing observing the tidal flat ecosystem. Please contact Ms. Lim Nayoon with any questions. Departure: next Friday at 1:00 PM. Destination: Gyeongju Bulguksa Temple. Please refer to the parent newsletter for details.",
+    "labels": {
+      "when": "next Friday at 1:00 PM",
+      "where": "Gyeongju Bulguksa Temple",
+      "items": null,
+      "task": "observing the tidal flat ecosystem",
+      "teacher": "Lim Nayoon"
+    }
+  }
+]
